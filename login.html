@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Private Client Salon | Maison BAKRI Paris • Milano</title>
+  <meta name="description" content="Enter the private client portal of Maison BAKRI. Access haute couture allocations, bespoke fittings, and archival collections.">
+  
+  <!-- Google Fonts: Editorial & Modern Luxury Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page-body">
+
+  <!-- Top Navigation Bar -->
+  <header class="auth-nav-bar">
+    <a href="index.html" class="auth-back-link">
+      <i data-lucide="arrow-left"></i>
+      <span>Return to Maison</span>
+    </a>
+
+    <div class="auth-nav-brand">
+      <a href="index.html" class="auth-nav-logo">BAKRI</a>
+      <span class="auth-nav-subtitle">PARIS • MILANO</span>
+    </div>
+
+    <div class="auth-nav-badge">
+      <span>Private Client Sanctuary</span>
+    </div>
+  </header>
+
+  <!-- Main Split Layout -->
+  <main class="auth-split-wrapper">
+    
+    <!-- Left Column: Editorial Runway Imagery & Atelier Heritage -->
+    <section class="auth-editorial-col" style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop');">
+      <div class="auth-editorial-overlay"></div>
+      
+      <div class="auth-editorial-content">
+        <span class="auth-atelier-tag">L'ATELIER DE CRÉATION • PARIS & MILANO</span>
+        <blockquote class="auth-editorial-quote">
+          "True luxury whispers; perfection is sculpted in silence and preserved across generations."
+        </blockquote>
+        <p class="auth-editorial-author">— Maison BAKRI Master Draper</p>
+
+        <ul class="auth-perks-list">
+          <li class="auth-perk-item">
+            <span class="perk-sparkle">✦</span>
+            <span>Priority allocations from the Paris and Milan haute couture ateliers.</span>
+          </li>
+          <li class="auth-perk-item">
+            <span class="perk-sparkle">✦</span>
+            <span>Archival runway pre-order access and private salon fittings in your city.</span>
+          </li>
+          <li class="auth-perk-item">
+            <span class="perk-sparkle">✦</span>
+            <span>Dedicated personal client concierge with direct encrypted private line.</span>
+          </li>
+          <li class="auth-perk-item">
+            <span class="perk-sparkle">✦</span>
+            <span>Complimentary worldwide white-glove shipping & signature monogramming.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Right Column: Authentication Card & Client Dashboard -->
+    <section class="auth-form-col">
+      <div class="auth-card-inner">
+
+        <!-- LOGGED-IN VIEW: CLIENT SALON DASHBOARD -->
+        <div id="clientDashboardPanel" class="client-dashboard-panel">
+          <div class="auth-header-block">
+            <span class="auth-kicker">MAISON BAKRI PRIVILÈGE</span>
+            <h1 class="auth-title">Private Client Salon</h1>
+            <p class="auth-desc">Welcome back to your private bespoke sanctuary.</p>
+          </div>
+
+          <div class="dashboard-hero-card">
+            <div class="client-profile-header">
+              <div class="client-crest-avatar" id="dashAvatar">AS</div>
+              <div class="client-info-meta">
+                <span class="client-vip-tier-tag">
+                  <i data-lucide="crown"></i>
+                  <span id="dashTier">Haute Connoisseur</span>
+                </span>
+                <h2 class="client-greeting-name" id="dashGreeting">Lord Alistair Sterling</h2>
+                <p class="client-id-text" id="dashId">Dossier: #MB-VIP-8821 • Member since 2024</p>
+              </div>
+            </div>
+
+            <div class="dashboard-stats-grid">
+              <div class="stat-item">
+                <span class="stat-value" id="dashOrders">3</span>
+                <span class="stat-label">Couture Commissions</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">Paris</span>
+                <span class="stat-label">Preferred Salon</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">Active</span>
+                <span class="stat-label">Fitting Profile</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Client Bio, Gender & Style Philosophy Card -->
+          <div class="client-bio-card" id="dashBioCard">
+            <div class="bio-header">
+              <div class="bio-title-wrap">
+                <span class="bio-title"><i data-lucide="feather"></i> Style Bio & Dossier</span>
+                <span class="client-gender-pill" id="dashGender"><i data-lucide="user"></i> Male</span>
+              </div>
+              <button type="button" class="btn-edit-profile-trigger" id="openEditProfileBtn">
+                <i data-lucide="edit-3"></i> <span>Edit Profile</span>
+              </button>
+            </div>
+            <p class="client-bio-text" id="dashBio">"Patron of haute couture and connoisseur of Italian silk tailoring and Savile Row heritage."</p>
+          </div>
+
+          <!-- Edit Profile Panel -->
+          <div class="profile-edit-panel" id="profileEditPanel">
+            <div class="profile-edit-header">
+              <h4><i data-lucide="sparkles"></i> Refine Bespoke Dossier</h4>
+            </div>
+            <form id="profileEditForm" class="auth-form" novalidate>
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label class="form-label" for="editSalutation">Salutation</label>
+                  <select id="editSalutation" class="form-select">
+                    <option value="Monsieur">Monsieur</option>
+                    <option value="Madame">Madame</option>
+                    <option value="Mademoiselle">Mademoiselle</option>
+                    <option value="Lady">Lady</option>
+                    <option value="Lord">Lord</option>
+                    <option value="Dr.">Dr.</option>
+                    <option value="Mx.">Mx.</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="editFullName">Legal Name / User Name</label>
+                  <input type="text" id="editFullName" class="form-input" required autocomplete="name">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="editGender">Gender / Tailoring Fit</label>
+                <select id="editGender" class="form-select">
+                  <option value="Male">Male / Pour Homme</option>
+                  <option value="Female">Female / Pour Femme</option>
+                  <option value="Non-Binary">Non-Binary / Unisexe</option>
+                  <option value="Prefer not to specify">Prefer not to specify</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="editBio">
+                  <span>About Me & Style Philosophy</span>
+                  <span class="form-label-optional">Bespoke Notes</span>
+                </label>
+                <textarea id="editBio" class="form-textarea" rows="3" placeholder="Describe your personal style, tailoring notes, or wardrobe philosophy..."></textarea>
+              </div>
+
+              <div class="profile-edit-actions">
+                <button type="submit" class="btn-auth-submit" id="saveProfileBtn">
+                  <i data-lucide="check" style="width: 15px; height: 15px;"></i>
+                  <span>Save Bespoke Dossier</span>
+                </button>
+                <button type="button" class="btn-cancel-edit" id="cancelEditProfileBtn">Cancel</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Dedicated Concierge Card -->
+          <div class="concierge-privilege-card">
+            <div class="concierge-card-left">
+              <div class="concierge-avatar-icon">
+                <i data-lucide="gem"></i>
+              </div>
+              <div class="concierge-details">
+                <h4 id="dashConcierge">Mme. Geneviève Laurent</h4>
+                <p>Personal Atelier Client Concierge • Paris</p>
+              </div>
+            </div>
+            <button class="btn-contact-concierge" id="conciergeContactBtn">
+              Direct Inquiry
+            </button>
+          <!-- Archival Commissions & Orders -->
+          <div class="client-orders-section" id="dashOrdersSection">
+            <div class="client-orders-header">
+              <h4><i data-lucide="package"></i> Archival Commissions & Orders</h4>
+              <span style="font-size: 0.7rem; color: var(--color-gold);" id="dashOrdersCountLabel">2 Commissions</span>
+            </div>
+            <div class="client-orders-list" id="dashOrdersList">
+              <!-- Injected via JS -->
+            </div>
+          </div>
+
+          <!-- Dashboard Actions -->
+          <div class="dashboard-actions-grid">
+            <a href="index.html#collections" class="btn-dashboard-action">
+              <i data-lucide="sparkles"></i>
+              <span>The Collections</span>
+            </a>
+            <a href="index.html#atelier" class="btn-dashboard-action">
+              <i data-lucide="calendar"></i>
+              <span>Book Salon Fitting</span>
+            </a>
+          </div>
+
+          <button class="btn-client-logout" id="dashLogoutBtn">
+            <i data-lucide="log-out"></i>
+            <span>Sign Out of Maison</span>
+          </button>
+        </div>
+
+        <!-- GUEST VIEW: SIGN IN / SIGN UP FORMS -->
+        <div id="guestAuthPanel">
+          <div class="auth-header-block">
+            <span class="auth-kicker">MAISON BAKRI PRIVILÈGE</span>
+            <h1 class="auth-title" id="authTitle">Enter the Maison</h1>
+            <p class="auth-desc" id="authSubtitle">Access your private salon, custom measurements, and bespoke allocations.</p>
+          </div>
+
+          <!-- VIP Demo Auto-fill Banner -->
+          <div class="auth-demo-banner" id="demoBanner">
+            <div class="auth-demo-text">
+              <strong>Lord Alistair Sterling</strong>
+              <span>One-click test sign-in with VIP Connoisseur profile</span>
+            </div>
+            <button type="button" class="btn-demo-auth" id="quickDemoBtn">
+              ✦ Quick VIP Demo
+            </button>
+          </div>
+
+          <!-- Tabs Switcher -->
+          <div class="auth-tabs-nav">
+            <button type="button" class="auth-tab-btn active" id="tabSignInBtn">Sign In</button>
+            <button type="button" class="auth-tab-btn" id="tabSignUpBtn">Create Account</button>
+          </div>
+
+          <!-- TAB 1: SIGN IN FORM -->
+          <div id="signInPanel" class="auth-form-panel active">
+            <form id="signInForm" class="auth-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="loginEmail">Email Address or Client ID</label>
+                <input type="email" id="loginEmail" class="form-input" placeholder="connoisseur@maisonbakri.com" required autocomplete="username">
+              </div>
+
+              <div class="form-group">
+                <div class="form-label">
+                  <span>Secret Key / Password</span>
+                </div>
+                <div class="password-field-wrapper">
+                  <input type="password" id="loginPassword" class="form-input" placeholder="••••••••••••" required autocomplete="current-password">
+                  <button type="button" class="password-toggle-btn" id="loginPasswordToggle" aria-label="Toggle password visibility">
+                    <i data-lucide="eye"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="auth-form-helpers">
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="rememberMeCheckbox" checked>
+                  <span>Keep me authenticated</span>
+                </label>
+                <a href="#" class="forgot-password-link" id="showForgotBtn">Forgotten password?</a>
+              </div>
+
+              <button type="submit" class="btn-auth-submit" id="signInSubmitBtn">
+                <span>ENTER THE MAISON</span>
+                <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
+              </button>
+            </form>
+
+            <div class="auth-divider">
+              <span class="auth-divider-line"></span>
+              <span class="auth-divider-text">OR AUTHENTICATE WITH</span>
+              <span class="auth-divider-line"></span>
+            </div>
+
+            <div class="auth-social-row">
+              <button type="button" class="btn-social-auth" id="appleAuthBtn">
+                <i data-lucide="apple"></i>
+                <span>Apple ID</span>
+              </button>
+              <button type="button" class="btn-social-auth" id="passkeyAuthBtn">
+                <i data-lucide="key"></i>
+                <span>Biometric Key</span>
+              </button>
+            </div>
+
+            <div class="auth-switch-prompt">
+              <span>Seeking bespoke membership?</span>
+              <a href="#" id="linkToSignUp">Request Maison Membership</a>
+            </div>
+          </div>
+
+          <!-- TAB 2: SIGN UP / REGISTRATION FORM -->
+          <div id="signUpPanel" class="auth-form-panel">
+            <form id="signUpForm" class="auth-form" novalidate>
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label class="form-label" for="regSalutation">Salutation</label>
+                  <select id="regSalutation" class="form-select">
+                    <option value="Monsieur">Monsieur</option>
+                    <option value="Madame">Madame</option>
+                    <option value="Mademoiselle">Mademoiselle</option>
+                    <option value="Lady">Lady</option>
+                    <option value="Lord">Lord</option>
+                    <option value="Dr.">Dr.</option>
+                    <option value="Mx.">Mx.</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="regFullName">Full Legal Name</label>
+                  <label class="form-label" for="regFullName">Full Legal Name / User Name</label>
+                  <input type="text" id="regFullName" class="form-input" placeholder="Alexandre de Saint-Germain" required autocomplete="name">
+                </div>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-group">
+                  <label class="form-label" for="regGender">Gender / Tailoring Fit</label>
+                  <select id="regGender" class="form-select">
+                    <option value="Male">Male / Pour Homme</option>
+                    <option value="Female">Female / Pour Femme</option>
+                    <option value="Non-Binary">Non-Binary / Unisexe</option>
+                    <option value="Prefer not to specify">Prefer not to specify</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label class="form-label" for="regEmail">Private Email Address</label>
+                  <input type="email" id="regEmail" class="form-input" placeholder="alexandre@couture.com" required autocomplete="email">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="regEmail">Private Email Address</label>
+                <input type="email" id="regEmail" class="form-input" placeholder="alexandre@couture.com" required autocomplete="email">
+                <label class="form-label" for="regBio">
+                  <span>About Me & Style Philosophy</span>
+                  <span class="form-label-optional">Optional</span>
+                </label>
+                <textarea id="regBio" class="form-textarea" rows="2" placeholder="Tell us about your sartorial tastes or tailoring preferences..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <div class="form-label">
+                  <span>Bespoke Secret Key / Password</span>
+                </div>
+                <div class="password-field-wrapper">
+                  <input type="password" id="regPassword" class="form-input" placeholder="At least 6 characters" required autocomplete="new-password">
+                  <button type="button" class="password-toggle-btn" id="regPasswordToggle" aria-label="Toggle password visibility">
+                    <i data-lucide="eye"></i>
+                  </button>
+                </div>
+                <!-- Luxury Password Strength Indicator -->
+                <div class="password-meter-container">
+                  <div class="password-meter-track">
+                    <div class="password-meter-fill" id="pwdMeterFill"></div>
+                  </div>
+                  <div class="password-meter-label" id="pwdMeterLabel">
+                    Security: <span class="weak-text">Required</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Haute Couture Interests -->
+              <div class="form-group">
+                <label class="form-label">
+                  <span>Couture Preferences</span>
+                  <span class="form-label-optional">Optional</span>
+                </label>
+                <div class="preference-grid">
+                  <div class="preference-pill">
+                    <input type="checkbox" id="prefCouture" value="Haute Couture" checked>
+                    <label for="prefCouture">Haute Couture</label>
+                  </div>
+                  <div class="preference-pill">
+                    <input type="checkbox" id="prefMenswear" value="Tailored Menswear" checked>
+                    <label for="prefMenswear">Tailored Menswear</label>
+                  </div>
+                  <div class="preference-pill">
+                    <input type="checkbox" id="prefSilk" value="Silk & Cashmere">
+                    <label for="prefSilk">Como Silk & Cashmere</label>
+                  </div>
+                  <div class="preference-pill">
+                    <input type="checkbox" id="prefLeather" value="Rare Leather Goods">
+                    <label for="prefLeather">Artisanal Leather</label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Checkboxes -->
+              <div class="form-group" style="gap: 0.8rem; margin-top: 0.3rem;">
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="regNewsletter" checked>
+                  <span>Receive private invitations to confidential runway previews & private salon exhibitions.</span>
+                </label>
+                <label class="form-checkbox-label">
+                  <input type="checkbox" id="regTerms" required checked>
+                  <span>I agree to the <a href="#">Maison BAKRI Connoisseur Charter</a> and Private Client Privacy Standards.</span>
+                </label>
+              </div>
+
+              <button type="submit" class="btn-auth-submit" id="signUpSubmitBtn">
+                <span>REQUEST MAISON ACCESS</span>
+                <i data-lucide="crown" style="width: 16px; height: 16px;"></i>
+              </button>
+            </form>
+
+            <div class="auth-switch-prompt">
+              <span>Already a registered connoisseur?</span>
+              <a href="#" id="linkToSignIn">Sign In to Salon</a>
+            </div>
+          </div>
+
+          <!-- TAB 3: FORGOT PASSWORD PANEL -->
+          <div id="forgotPanel" class="auth-form-panel">
+            <div class="auth-header-block" style="margin-bottom: 1.5rem;">
+              <h2 style="font-family: var(--font-serif); font-size: 1.6rem; color: var(--color-pearl); margin-bottom: 0.4rem;">Credential Recovery</h2>
+              <p class="auth-desc">Enter the private email registered with Maison BAKRI. We will immediately dispatch secure recovery instructions.</p>
+            </div>
+
+            <form id="forgotForm" class="auth-form" novalidate>
+              <div class="form-group">
+                <label class="form-label" for="forgotEmail">Registered Email Address</label>
+                <input type="email" id="forgotEmail" class="form-input" placeholder="connoisseur@maisonbakri.com" required>
+              </div>
+
+              <button type="submit" class="btn-auth-submit">
+                <span>DISPATCH RECOVERY LINK</span>
+                <i data-lucide="send" style="width: 16px; height: 16px;"></i>
+              </button>
+            </form>
+
+            <div class="auth-switch-prompt">
+              <a href="#" id="backToSignInFromForgot">← Return to Sign In</a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Floating Toast Notification System -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Shared Auth Engine -->
+  <script src="auth.js"></script>
+
+  <!-- Auth Page Controller Script -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Elements
+      const guestAuthPanel = document.getElementById('guestAuthPanel');
+      const clientDashboardPanel = document.getElementById('clientDashboardPanel');
+      const demoBanner = document.getElementById('demoBanner');
+
+      const tabSignInBtn = document.getElementById('tabSignInBtn');
+      const tabSignUpBtn = document.getElementById('tabSignUpBtn');
+      const signInPanel = document.getElementById('signInPanel');
+      const signUpPanel = document.getElementById('signUpPanel');
+      const forgotPanel = document.getElementById('forgotPanel');
+
+      const authTitle = document.getElementById('authTitle');
+      const authSubtitle = document.getElementById('authSubtitle');
+
+      const signInForm = document.getElementById('signInForm');
+      const signUpForm = document.getElementById('signUpForm');
+      const forgotForm = document.getElementById('forgotForm');
+
+      const loginEmail = document.getElementById('loginEmail');
+      const loginPassword = document.getElementById('loginPassword');
+      const loginPasswordToggle = document.getElementById('loginPasswordToggle');
+
+      const regPassword = document.getElementById('regPassword');
+      const regPasswordToggle = document.getElementById('regPasswordToggle');
+      const pwdMeterFill = document.getElementById('pwdMeterFill');
+      const pwdMeterLabel = document.getElementById('pwdMeterLabel');
+
+      const quickDemoBtn = document.getElementById('quickDemoBtn');
+      const showForgotBtn = document.getElementById('showForgotBtn');
+      const backToSignInFromForgot = document.getElementById('backToSignInFromForgot');
+      const linkToSignUp = document.getElementById('linkToSignUp');
+      const linkToSignIn = document.getElementById('linkToSignIn');
+
+      const dashLogoutBtn = document.getElementById('dashLogoutBtn');
+      const conciergeContactBtn = document.getElementById('conciergeContactBtn');
+      const appleAuthBtn = document.getElementById('appleAuthBtn');
+      const passkeyAuthBtn = document.getElementById('passkeyAuthBtn');
+
+      // Toast Notification Function
+      const showToast = (message, icon = 'sparkles') => {
+        const toastContainer = document.getElementById('toastContainer');
+        if (!toastContainer) return;
+        const toast = document.createElement('div');
+        toast.className = 'toast';
+        toast.innerHTML = `
+          <div class="toast-icon"><i data-lucide="${icon}"></i></div>
+          <div class="toast-message">${message}</div>
+        `;
+        toastContainer.appendChild(toast);
+        lucide.createIcons();
+        setTimeout(() => {
+          toast.classList.add('out');
+          setTimeout(() => toast.remove(), 400);
+        }, 3800);
+      };
+
+      // Password visibility toggle helper
+      const togglePasswordVisibility = (inputEl, btnEl) => {
+        if (inputEl.type === 'password') {
+          inputEl.type = 'text';
+          btnEl.innerHTML = '<i data-lucide="eye-off"></i>';
+        } else {
+          inputEl.type = 'password';
+          btnEl.innerHTML = '<i data-lucide="eye"></i>';
+        }
+        lucide.createIcons();
+      };
+
+      if (loginPasswordToggle) {
+        loginPasswordToggle.addEventListener('click', () => togglePasswordVisibility(loginPassword, loginPasswordToggle));
+      }
+      if (regPasswordToggle) {
+        regPasswordToggle.addEventListener('click', () => togglePasswordVisibility(regPassword, regPasswordToggle));
+      }
+
+      // Live Password Strength Meter
+      if (regPassword) {
+        regPassword.addEventListener('input', (e) => {
+          const pass = e.target.value;
+          const strength = MaisonAuth.getPasswordStrength(pass);
+          
+          pwdMeterFill.className = 'password-meter-fill';
+          if (strength.level === 'weak') {
+            pwdMeterFill.classList.add('weak');
+            pwdMeterLabel.innerHTML = `Security: <span class="weak-text">${strength.label}</span>`;
+          } else if (strength.level === 'medium') {
+            pwdMeterFill.classList.add('medium');
+            pwdMeterLabel.innerHTML = `Security: <span class="medium-text">${strength.label}</span>`;
+          } else if (strength.level === 'strong') {
+            pwdMeterFill.classList.add('strong');
+            pwdMeterLabel.innerHTML = `Security: <span class="strong-text">${strength.label}</span>`;
+          } else {
+            pwdMeterLabel.innerHTML = `Security: <span class="weak-text">Required</span>`;
+          }
+        });
+      }
+
+      // Switch to Sign In Tab
+      const switchToSignIn = () => {
+        tabSignInBtn.classList.add('active');
+        tabSignUpBtn.classList.remove('active');
+        signInPanel.classList.add('active');
+        signUpPanel.classList.remove('active');
+        forgotPanel.classList.remove('active');
+        authTitle.textContent = 'Enter the Maison';
+        authSubtitle.textContent = 'Access your private salon, custom measurements, and bespoke allocations.';
+        demoBanner.style.display = 'flex';
+      };
+
+      // Switch to Sign Up Tab
+      const switchToSignUp = () => {
+        tabSignUpBtn.classList.add('active');
+        tabSignInBtn.classList.remove('active');
+        signUpPanel.classList.add('active');
+        signInPanel.classList.remove('active');
+        forgotPanel.classList.remove('active');
+        authTitle.textContent = 'Request Membership';
+        authSubtitle.textContent = 'Join an elite circle of haute couture patrons with bespoke atelier privileges.';
+        demoBanner.style.display = 'none';
+      };
+
+      // Switch to Forgot Password
+      const switchToForgot = () => {
+        tabSignInBtn.classList.remove('active');
+        tabSignUpBtn.classList.remove('active');
+        signInPanel.classList.remove('active');
+        signUpPanel.classList.remove('active');
+        forgotPanel.classList.add('active');
+        authTitle.textContent = 'Client Key Recovery';
+        authSubtitle.textContent = 'Secure dispatch of encrypted salon restoration instructions.';
+        demoBanner.style.display = 'none';
+      };
+
+      tabSignInBtn.addEventListener('click', switchToSignIn);
+      tabSignUpBtn.addEventListener('click', switchToSignUp);
+      showForgotBtn.addEventListener('click', (e) => { e.preventDefault(); switchToForgot(); });
+      backToSignInFromForgot.addEventListener('click', (e) => { e.preventDefault(); switchToSignIn(); });
+      linkToSignUp.addEventListener('click', (e) => { e.preventDefault(); switchToSignUp(); });
+      linkToSignIn.addEventListener('click', (e) => { e.preventDefault(); switchToSignIn(); });
+
+      // Quick VIP Demo Login Fill & Execute
+      quickDemoBtn.addEventListener('click', async () => {
+        loginEmail.value = MaisonAuth.DEMO_CLIENT.email;
+        loginPassword.value = MaisonAuth.DEMO_CLIENT.password;
+        showToast('Authenticating VIP Dossier for Lord Alistair...', 'sparkles');
+        try {
+          const user = await MaisonAuth.login(loginEmail.value, loginPassword.value);
+          showToast(`Welcome to Maison BAKRI, ${user.salutation} ${user.fullName}.`, 'award');
+          renderState();
+        } catch (err) {
+          showToast(err.message, 'alert-circle');
+        }
+      });
+
+      // Sign In Form Submission
+      signInForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const email = loginEmail.value.trim();
+        const pass = loginPassword.value.trim();
+
+        if (!email || !pass) {
+          showToast('Please enter both your email address and password.', 'shield-alert');
+          return;
+        }
+
+        try {
+          const submitBtn = document.getElementById('signInSubmitBtn');
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = `<span>VERIFYING CREDENTIALS...</span>`;
+
+          const user = await MaisonAuth.login(email, pass);
+          showToast(`Bienvenue, ${user.salutation} ${user.fullName}.`, 'award');
+          renderState();
+        } catch (err) {
+          showToast(err.message, 'shield-alert');
+        } finally {
+          const submitBtn = document.getElementById('signInSubmitBtn');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = `<span>ENTER THE MAISON</span><i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>`;
+          lucide.createIcons();
+        }
+      });
+
+      // Sign Up Form Submission
+      signUpForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const salutation = document.getElementById('regSalutation').value;
+        const fullName = document.getElementById('regFullName').value.trim();
+        const gender = document.getElementById('regGender').value;
+        const bio = document.getElementById('regBio').value.trim();
+        const email = document.getElementById('regEmail').value.trim();
+        const password = regPassword.value.trim();
+        const termsAgreed = document.getElementById('regTerms').checked;
+
+        if (!termsAgreed) {
+          showToast('Please accept the Maison BAKRI Connoisseur Charter to continue.', 'shield-alert');
+          return;
+        }
+
+        // Get interests
+        const interests = [];
+        if (document.getElementById('prefCouture').checked) interests.push('Haute Couture');
+        if (document.getElementById('prefMenswear').checked) interests.push('Tailored Menswear');
+        if (document.getElementById('prefSilk').checked) interests.push('Silk & Cashmere');
+        if (document.getElementById('prefLeather').checked) interests.push('Artisanal Leather');
+
+        try {
+          const submitBtn = document.getElementById('signUpSubmitBtn');
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = `<span>CREATING DOSSIER...</span>`;
+
+          const newUser = await MaisonAuth.register({
+            salutation,
+            fullName,
+            email,
+            password,
+            gender,
+            bio,
+            interests
+          });
+
+          showToast(`Private Dossier granted. Welcome, ${newUser.salutation} ${newUser.fullName}.`, 'award');
+          renderState();
+        } catch (err) {
+          showToast(err.message, 'shield-alert');
+        } finally {
+          const submitBtn = document.getElementById('signUpSubmitBtn');
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = `<span>REQUEST MAISON ACCESS</span><i data-lucide="crown" style="width: 16px; height: 16px;"></i>`;
+          lucide.createIcons();
+        }
+      });
+
+      // Profile Edit Logic
+      const openEditProfileBtn = document.getElementById('openEditProfileBtn');
+      const cancelEditProfileBtn = document.getElementById('cancelEditProfileBtn');
+      const profileEditPanel = document.getElementById('profileEditPanel');
+      const profileEditForm = document.getElementById('profileEditForm');
+      const editFullName = document.getElementById('editFullName');
+      const editSalutation = document.getElementById('editSalutation');
+      const editGender = document.getElementById('editGender');
+      const editBio = document.getElementById('editBio');
+
+      if (openEditProfileBtn) {
+        openEditProfileBtn.addEventListener('click', () => {
+          const user = MaisonAuth.getCurrentUser();
+          if (user) {
+            editFullName.value = user.fullName || '';
+            editSalutation.value = user.salutation || 'Monsieur';
+            editGender.value = user.gender || 'Male';
+            editBio.value = user.bio || '';
+          }
+          profileEditPanel.classList.add('active');
+          lucide.createIcons();
+        });
+      }
+
+      if (cancelEditProfileBtn) {
+        cancelEditProfileBtn.addEventListener('click', () => {
+          profileEditPanel.classList.remove('active');
+        });
+      }
+
+      if (profileEditForm) {
+        profileEditForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const fullName = editFullName.value.trim();
+          const salutation = editSalutation.value;
+          const gender = editGender.value;
+          const bio = editBio.value.trim();
+
+          if (!fullName) {
+            showToast('Please enter your full legal name / username.', 'shield-alert');
+            return;
+          }
+
+          const saveBtn = document.getElementById('saveProfileBtn');
+          saveBtn.disabled = true;
+          saveBtn.innerHTML = `<span>SAVING DOSSIER...</span>`;
+
+          try {
+            const updated = await MaisonAuth.updateProfile({
+              fullName,
+              salutation,
+              gender,
+              bio
+            });
+            showToast('Bespoke dossier updated successfully.', 'check-circle');
+            profileEditPanel.classList.remove('active');
+            renderState();
+          } catch (err) {
+            showToast(err.message, 'shield-alert');
+          } finally {
+            saveBtn.disabled = false;
+            saveBtn.innerHTML = `<i data-lucide="check" style="width: 15px; height: 15px;"></i><span>Save Bespoke Dossier</span>`;
+            lucide.createIcons();
+          }
+        });
+      }
+
+      // Forgot Password Form Submission
+      forgotForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const email = document.getElementById('forgotEmail').value.trim();
+        if (!email) {
+          showToast('Please specify your registered email.', 'shield-alert');
+          return;
+        }
+        showToast(`Restoration dispatch initiated. Verification link sent to ${email}.`, 'sparkles');
+        forgotForm.reset();
+        setTimeout(() => switchToSignIn(), 2200);
+      });
+
+      // Social Auth Placeholders
+      appleAuthBtn.addEventListener('click', () => {
+        showToast('Redirecting to Apple Private Relay Connoisseur Service...', 'apple');
+      });
+      passkeyAuthBtn.addEventListener('click', () => {
+        showToast('Initiating Biometric Touch / Face ID salon scan...', 'key');
+        setTimeout(() => {
+          loginEmail.value = MaisonAuth.DEMO_CLIENT.email;
+          loginPassword.value = MaisonAuth.DEMO_CLIENT.password;
+          quickDemoBtn.click();
+        }, 1000);
+      });
+
+      // Concierge Contact Button
+      conciergeContactBtn.addEventListener('click', () => {
+        showToast('Direct dispatch to Mme. Laurent opened. Your concierge will reply within 15 minutes.', 'award');
+      });
+
+      // Sign Out Button
+      dashLogoutBtn.addEventListener('click', async () => {
+        await MaisonAuth.logout();
+        showToast('You have safely exited the Private Client Salon.', 'log-out');
+        renderState();
+      });
+
+      // Render Archival Orders
+      const renderOrders = async () => {
+        const user = MaisonAuth.getCurrentUser();
+        if (!user) return;
+        try {
+          const orders = await MaisonAuth.getOrders();
+          const countLabel = document.getElementById('dashOrdersCountLabel');
+          if (countLabel) {
+            countLabel.textContent = `${orders.length} Commission${orders.length === 1 ? '' : 's'}`;
+          }
+          const dashOrdersEl = document.getElementById('dashOrders');
+          if (dashOrdersEl) {
+            dashOrdersEl.textContent = orders.length;
+          }
+          const listContainer = document.getElementById('dashOrdersList');
+          if (listContainer) {
+            if (orders.length === 0) {
+              listContainer.innerHTML = `
+                <div style="text-align: center; padding: 1.5rem; color: var(--color-text-dim); font-size: 0.8rem;">
+                  No archival commissions recorded yet.
+                </div>
+              `;
+            } else {
+              listContainer.innerHTML = orders.map(ord => {
+                const itemCount = (ord.items || []).reduce((sum, item) => sum + (item.quantity || 1), 0);
+                const firstItemTitle = (ord.items && ord.items[0]) ? ord.items[0].title : 'Bespoke Garment';
+                const extraCount = itemCount > 1 ? ` + ${itemCount - 1} other piece${itemCount > 2 ? 's' : ''}` : '';
+                const totalFormatted = `$${(ord.subtotalUSD || 0).toLocaleString('en-US')}`;
+
+                return `
+                  <div class="order-history-card">
+                    <div class="order-history-top">
+                      <span class="order-history-num">${ord.orderNumber || '#MB-COMMISSION'}</span>
+                      <span class="order-status-tag">${ord.status || 'In Atelier Hand-Pressing'}</span>
+                    </div>
+                    <div class="order-history-items-row">
+                      <span>${firstItemTitle}${extraCount}</span>
+                      <strong style="color: var(--color-gold-bright);">${totalFormatted}</strong>
+                    </div>
+                    <div style="font-size: 0.68rem; color: var(--color-text-dim); margin-top: 0.35rem; display: flex; justify-content: space-between;">
+                      <span>${ord.createdAt || 'Recent'}</span>
+                      <span>${ord.paymentMethod || 'Centurion'}</span>
+                    </div>
+                  </div>
+                `;
+              }).join('');
+            }
+          }
+          lucide.createIcons();
+        } catch (e) {
+          console.error('Error rendering orders:', e);
+        }
+      };
+
+      // Render Dashboard State vs Guest Form
+      const renderState = () => {
+        const user = MaisonAuth.getCurrentUser();
+        if (user) {
+          guestAuthPanel.style.display = 'none';
+          clientDashboardPanel.classList.add('active');
+
+          document.getElementById('dashAvatar').textContent = user.initials || 'BK';
+          document.getElementById('dashTier').textContent = user.tier || 'Haute Connoisseur';
+          document.getElementById('dashGreeting').textContent = `${user.salutation || ''} ${user.fullName}`;
+          document.getElementById('dashId').textContent = `Dossier: ${user.id} • Member since ${user.memberSince || '2026'}`;
+          document.getElementById('dashOrders').textContent = user.ordersCount !== undefined ? user.ordersCount : 1;
+          document.getElementById('dashConcierge').textContent = user.concierge || 'Mme. Geneviève Laurent';
+
+          // Render Gender & Bio
+          const dashGenderEl = document.getElementById('dashGender');
+          if (dashGenderEl) {
+            dashGenderEl.innerHTML = `<i data-lucide="user"></i> ${user.gender || 'Prefer not to say'}`;
+          }
+          const dashBioEl = document.getElementById('dashBio');
+          if (dashBioEl) {
+            dashBioEl.textContent = user.bio ? `"${user.bio}"` : '"Maison BAKRI Connoisseur dedicated to quiet luxury."';
+          }
+
+          // Render Orders
+          renderOrders();
+        } else {
+          clientDashboardPanel.classList.remove('active');
+          guestAuthPanel.style.display = 'block';
+          switchToSignIn();
+        }
+        lucide.createIcons();
+      };
+
+      // Listen for external auth changes
+      window.addEventListener('bakri-auth-changed', renderState);
+
+      // Initial Render
+      renderState();
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
+

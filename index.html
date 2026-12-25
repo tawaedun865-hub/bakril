@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAKRI | Haute Couture & Luxury Ready-To-Wear</title>
+  <meta name="description" content="Maison BAKRI — Exceptional tailoring, pure Italian silk, cashmere, and bespoke haute couture for discerning connoisseurs worldwide.">
+  
+  <!-- Google Fonts: Editorial & Modern Luxury Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@200;300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Luxury Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="announcement-content">
+      <span>Complimentary Worldwide White-Glove Shipping on all Orders</span>
+      <span class="divider">✦</span>
+      <span>Private Salon & Bespoke Consultations Available in Paris, London, Dubai & New York</span>
+      <span class="divider">✦</span>
+      <span>Autumn/Winter Haute Couture Collection Now Revealed</span>
+    </div>
+  </div>
+
+  <!-- Main Navigation Bar -->
+  <header class="header" id="header">
+    <div class="header-container">
+      <!-- Mobile Menu Trigger -->
+      <button class="icon-btn mobile-menu-btn" id="mobileMenuOpen" aria-label="Open Navigation Menu">
+        <i data-lucide="menu"></i>
+      </button>
+
+      <!-- Left Nav Links (Desktop) -->
+      <nav class="desktop-nav">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#collections" class="nav-link">Collections</a></li>
+          <li class="nav-item"><a href="#heritage" class="nav-link">The Maison</a></li>
+          <li class="nav-item"><a href="#lookbook" class="nav-link">Lookbook</a></li>
+          <li class="nav-item"><a href="#atelier" class="nav-link">The Atelier</a></li>
+        </ul>
+      </nav>
+
+      <!-- Brand Logo -->
+      <div class="brand-logo-wrapper">
+        <a href="#" class="brand-logo">BAKRI</a>
+        <span class="brand-subtext">PARIS • MILANO</span>
+      </div>
+
+      <!-- Right Utility Actions -->
+      <div class="header-actions">
+        <!-- Currency Selector -->
+        <div class="currency-dropdown-wrapper">
+          <select id="currencySelect" class="currency-select" aria-label="Select Currency">
+            <option value="USD">USD ($)</option>
+            <option value="EUR">EUR (€)</option>
+            <option value="GBP">GBP (£)</option>
+            <option value="AED">AED (د.إ)</option>
+          </select>
+        </div>
+
+        <!-- Search Button -->
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Search Catalog">
+          <i data-lucide="search"></i>
+        </button>
+
+        <!-- Private Client Account Button -->
+        <button class="icon-btn account-btn" id="accountToggleBtn" aria-label="Private Client Salon" title="Private Client Salon">
+          <span id="accountIconWrapper">
+            <i data-lucide="user"></i>
+          </span>
+          <span class="account-vip-dot" id="accountVipDot" style="display: none;"></span>
+        </button>
+
+        <!-- Wishlist Button -->
+        <button class="icon-btn wishlist-btn" id="wishlistToggleBtn" aria-label="Wishlist">
+          <i data-lucide="heart"></i>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+
+        <!-- Cart Button -->
+        <button class="icon-btn cart-btn" id="cartToggleBtn" aria-label="Shopping Bag">
+          <i data-lucide="shopping-bag"></i>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Collapsible Search Bar -->
+    <div class="search-overlay-bar" id="searchOverlayBar">
+      <div class="search-input-container">
+        <i data-lucide="search" class="search-bar-icon"></i>
+        <input type="text" id="searchInput" placeholder="Search silk jackets, bespoke evening wear, leather goods..." autocomplete="off">
+        <button class="icon-btn close-search-btn" id="searchCloseBtn" aria-label="Close search">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-drawer-header">
+      <span class="drawer-title">MAISON BAKRI</span>
+      <button class="icon-btn" id="mobileMenuClose" aria-label="Close Menu">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+    <nav class="mobile-nav">
+      <a href="#collections" class="mobile-nav-link">Haute Couture</a>
+      <a href="#collections" class="mobile-nav-link">Bespoke Tailoring</a>
+      <a href="#collections" class="mobile-nav-link">Silk & Cashmere</a>
+      <a href="#collections" class="mobile-nav-link">Leather & Accessories</a>
+      <a href="#heritage" class="mobile-nav-link">The Maison Heritage</a>
+      <a href="#lookbook" class="mobile-nav-link">Autumn/Winter Lookbook</a>
+      <a href="#atelier" class="mobile-nav-link">Book Atelier Consultation</a>
+      <a href="login.html" class="mobile-nav-link mobile-account-nav-link">
+        <i data-lucide="user" style="width: 16px; height: 16px; margin-right: 8px; vertical-align: text-bottom; color: var(--color-gold);"></i> Private Client Salon
+      </a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <p class="concierge-note">Concierge Client Relations</p>
+      <a href="mailto:concierge@maisonbakri.com" class="concierge-email">concierge@maisonbakri.com</a>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-bg-slider">
+      <div class="hero-slide active" style="background-image: linear-gradient(to top, rgba(11,11,11,0.85) 0%, rgba(11,11,11,0.2) 60%, rgba(11,11,11,0.4) 100%), url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop');">
+      </div>
+    </div>
+    <div class="hero-overlay-content">
+      <span class="hero-season-tag">AUTUMN / WINTER 2026</span>
+      <h1 class="hero-title">THE ART OF QUIET LUXURY</h1>
+      <p class="hero-subtitle">Meticulously handcrafted in our Como and Biella ateliers from the world's most rare silks, vicuña, and virgin wools.</p>
+      <div class="hero-cta-group">
+        <a href="#collections" class="btn btn-primary">DISCOVER COLLECTION</a>
+        <a href="#lookbook" class="btn btn-secondary">VIEW THE RUNWAY</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>SCROLL TO EXPLORE</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Maison Heritage / Philosophy -->
+  <section class="heritage-section" id="heritage">
+    <div class="container">
+      <div class="heritage-grid">
+        <div class="heritage-content">
+          <span class="section-kicker">MAISON PHILOSOPHY</span>
+          <h2 class="section-title">Elegance Without Noise.<br>Craftsmanship Without Compromise.</h2>
+          <p class="lead-text">
+            Founded on the revered principles of Parisian haute couture and Italian tailoring traditions, <strong>BAKRI</strong> creates timeless heirloom pieces for individuals of distinct taste.
+          </p>
+          <p class="body-text">
+            Every lapel is hand-stitched, every fabric sustainably sourced from historic European mills with centuries of heritage. We do not chase fleeting trends; we define everlasting poise.
+          </p>
+          <div class="heritage-stats">
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Handcrafted in Europe</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">38+</span>
+              <span class="stat-label">Hours per Garment</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">Bespoke</span>
+              <span class="stat-label">Custom Measurement Fitting</span>
+            </div>
+          </div>
+        </div>
+        <div class="heritage-image-wrapper">
+          <div class="heritage-img-card primary-img">
+            <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=1000&auto=format&fit=crop" alt="Bakri Atelier Tailoring Craftsmanship">
+          </div>
+          <div class="heritage-img-card secondary-img">
+            <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=600&auto=format&fit=crop" alt="High Fashion Model Silk Gown">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curated Collections Section -->
+  <section class="collections-section" id="collections">
+    <div class="container">
+      <div class="section-header-centered">
+        <span class="section-kicker">CURATED RELEASES</span>
+        <h2 class="section-title">The Seasonal Wardrobe</h2>
+        <p class="section-subtitle">Exquisite silhouettes tailored for red carpet galas, private salons, and effortless sophistication.</p>
+        
+        <!-- Category Filter Tabs -->
+        <div class="filter-tabs" id="filterTabs">
+          <button class="filter-btn active" data-category="all">All Creations</button>
+          <button class="filter-btn" data-category="couture">Haute Couture</button>
+          <button class="filter-btn" data-category="menswear">Tailored Menswear</button>
+          <button class="filter-btn" data-category="womenswear">Evening & Gowns</button>
+          <button class="filter-btn" data-category="cashmere">Silk & Cashmere</button>
+          <button class="filter-btn" data-category="accessories">Leather & Accessories</button>
+        </div>
+      </div>
+
+      <!-- Products Grid Container -->
+      <div class="products-grid" id="productsGrid">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial Lookbook Carousel / Spotlight -->
+  <section class="lookbook-section" id="lookbook">
+    <div class="container">
+      <div class="lookbook-banner">
+        <div class="lookbook-content">
+          <span class="section-kicker light">EDITORIAL LOOKBOOK</span>
+          <h2 class="lookbook-title">The Midnight Gala Edition</h2>
+          <p class="lookbook-desc">A study in chiaroscuro lighting, velvet textures, and sculpted double-breasted silhouettes designed for unforgettable evenings.</p>
+          <div class="lookbook-features">
+            <div class="lb-feature-item">
+              <i data-lucide="sparkles"></i>
+              <span>Hand-beaded micro Swarovski crystal accents</span>
+            </div>
+            <div class="lb-feature-item">
+              <i data-lucide="feather"></i>
+              <span>Featherweight 14-micron Loro Piana cashmere</span>
+            </div>
+          </div>
+          <button class="btn btn-gold" id="openLookbookModalBtn">EXPLORE THE RUNWAY GALLERY</button>
+        </div>
+        <div class="lookbook-visual">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1000&auto=format&fit=crop" alt="Bakri Luxury Lookbook Model">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Atelier & Bespoke Appointment Booking -->
+  <section class="atelier-section" id="atelier">
+    <div class="container">
+      <div class="atelier-wrapper">
+        <div class="atelier-info">
+          <span class="section-kicker">PRIVATE CLIENT SERVICES</span>
+          <h2 class="section-title">The Private Atelier Experience</h2>
+          <p class="atelier-text">
+            Experience the pinnacle of sartorial elegance. Reserve an exclusive 1-on-1 private salon consultation with our master tailors and personal stylists at any of our flagship salons or in the comfort of your private residence.
+          </p>
+          <ul class="atelier-benefits">
+            <li><i data-lucide="check-circle-2"></i> Bespoke body measurement & 3D digital pattern archive</li>
+            <li><i data-lucide="check-circle-2"></i> Access to private rare archive fabric swatch vaults</li>
+            <li><i data-lucide="check-circle-2"></i> Personalized monogramming & custom hand-finishing</li>
+            <li><i data-lucide="check-circle-2"></i> Champagne tasting and private lounge access</li>
+          </ul>
+        </div>
+
+        <div class="atelier-form-card">
+          <h3 class="form-title">Reserve a Consultation</h3>
+          <p class="form-subtitle">Our Private Client Concierge will contact you within 2 hours.</p>
+          <form id="appointmentForm" class="appointment-form">
+            <div class="form-group">
+              <label for="clientName">Full Name</label>
+              <input type="text" id="clientName" required placeholder="Lord / Lady / Mr. / Ms. Your Name">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="clientEmail">Email Address</label>
+                <input type="email" id="clientEmail" required placeholder="vip@domain.com">
+              </div>
+              <div class="form-group">
+                <label for="clientPhone">Contact Number</label>
+                <input type="tel" id="clientPhone" required placeholder="+1 (555) 000-0000">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="salonLocation">Flagship Salon</label>
+                <select id="salonLocation" required>
+                  <option value="Paris">Paris — Rue du Faubourg Saint-Honoré</option>
+                  <option value="Milan">Milan — Via Monte Napoleone</option>
+                  <option value="London">London — New Bond Street</option>
+                  <option value="New York">New York — Madison Avenue</option>
+                  <option value="Dubai">Dubai — Fashion Avenue, Dubai Mall</option>
+                  <option value="Virtual">Virtual Private Concierge (Worldwide)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="preferredDate">Preferred Date</label>
+                <input type="date" id="preferredDate" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="serviceType">Consultation Category</label>
+              <select id="serviceType" required>
+                <option value="Haute Couture Gala Gown">Haute Couture Gala Gown</option>
+                <option value="Bespoke Tuxedo & Tailoring">Bespoke Tuxedo & Savile Tailoring</option>
+                <option value="Bridal & Red Carpet Atelier">Bridal & Red Carpet Atelier</option>
+                <option value="Seasonal Wardrobe Curation">Seasonal Wardrobe Curation</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">CONFIRM PRIVATE APPOINTMENT</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Editorial Press Quotes -->
+  <section class="press-section">
+    <div class="container">
+      <div class="press-grid">
+        <div class="press-card">
+          <p class="press-quote">"BAKRI redefines the modern standard of quiet luxury with tailoring so immaculate it feels weightless."</p>
+          <span class="press-source">VOGUE INTERNATIONAL</span>
+        </div>
+        <div class="press-card">
+          <p class="press-quote">"The pinnacle of contemporary gentleman's attire. Unrivaled Italian drape and razor-sharp silhouettes."</p>
+          <span class="press-source">GQ STYLE</span>
+        </div>
+        <div class="press-card">
+          <p class="press-quote">"Maison BAKRI has crafted an aesthetic universe where timeless craftsmanship meets modern avant-garde."</p>
+          <span class="press-source">HARPER'S BAZAAR</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIP Inner Circle Newsletter -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-box">
+        <span class="section-kicker">THE INNER CIRCLE</span>
+        <h2 class="newsletter-title">Join The Maison Guild</h2>
+        <p class="newsletter-desc">Receive private invitations to runway debuts, early access to strictly limited numbered releases, and bespoke styling digests.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" id="newsletterEmail" placeholder="Enter your private email address" required>
+          <button type="submit" class="btn btn-gold">REQUEST ACCESS</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Luxury Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand-col">
+          <a href="#" class="footer-logo">BAKRI</a>
+          <p class="footer-bio">
+            Maison BAKRI represents the zenith of modern luxury, creating handcrafted haute couture and ready-to-wear pieces for connoisseurs worldwide.
+          </p>
+          <div class="footer-socials">
+            <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+            <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+            <a href="#" aria-label="YouTube"><i data-lucide="youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">COLLECTIONS</h4>
+          <ul>
+            <li><a href="#collections">Autumn/Winter Runway</a></li>
+            <li><a href="#collections">Bespoke Eveningwear</a></li>
+            <li><a href="#collections">Silk Crepe de Chine</a></li>
+            <li><a href="#collections">Vicuña & Cashmere</a></li>
+            <li><a href="#collections">Fine Leather Goods</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">THE MAISON</h4>
+          <ul>
+            <li><a href="#heritage">Artisanal Heritage</a></li>
+            <li><a href="#atelier">The Paris Atelier</a></li>
+            <li><a href="#atelier">Private Salons</a></li>
+            <li><a href="#">Sustainability & Mills</a></li>
+            <li><a href="#">Careers at Bakri</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">CLIENT CONCIERGE</h4>
+          <ul>
+            <li><a href="#atelier">Book Private Fitting</a></li>
+            <li><a href="#">White Glove Delivery</a></li>
+            <li><a href="#">Bespoke Monogramming</a></li>
+            <li><a href="#">Authentication & Care</a></li>
+            <li><a href="mailto:concierge@maisonbakri.com">Direct Line: +33 1 42 68 00 00</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-copy">
+          &copy; <span id="currentYear">2026</span> MAISON BAKRI HAUTE COUTURE. ALL RIGHTS RESERVED.
+        </div>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Legal Notice</a>
+          <a href="#">Ethics & Provenance</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick View Product Modal -->
+  <div class="modal" id="quickViewModal" aria-hidden="true">
+    <div class="modal-overlay" id="quickViewOverlay"></div>
+    <div class="modal-dialog quick-view-dialog">
+      <button class="modal-close-btn" id="closeQuickViewBtn" aria-label="Close modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="modal-body quick-view-body" id="quickViewContent">
+        <!-- Dynamically rendered via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Runway Gallery Modal -->
+  <div class="modal" id="runwayGalleryModal" aria-hidden="true">
+    <div class="modal-overlay" id="runwayOverlay"></div>
+    <div class="modal-dialog runway-gallery-dialog">
+      <button class="modal-close-btn" id="closeRunwayBtn" aria-label="Close runway modal">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="runway-modal-header">
+        <span class="section-kicker">AUTUMN / WINTER RUNWAY SHOWCASE</span>
+        <h3 class="runway-modal-title">Maison Bakri Défilé Privé</h3>
+      </div>
+      <div class="runway-gallery-grid" id="runwayGalleryGrid">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Shopping Bag Slide-Over Drawer -->
+  <div class="cart-drawer-container" id="cartDrawer">
+    <div class="cart-drawer-overlay" id="cartDrawerOverlay"></div>
+    <div class="cart-drawer-panel">
+      <div class="cart-drawer-header">
+        <div class="cart-header-title">
+          <i data-lucide="shopping-bag"></i>
+          <span>YOUR SHOPPING BAG</span>
+          <span class="cart-badge-count" id="cartDrawerCount">(0)</span>
+        </div>
+        <button class="icon-btn" id="closeCartBtn" aria-label="Close Shopping Bag">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+
+      <!-- Free Delivery Progress Bar -->
+      <div class="delivery-progress-container">
+        <div class="progress-info">
+          <span id="deliveryProgressText">Complimentary White-Glove Shipping Applied</span>
+        </div>
+        <div class="progress-bar-bg">
+          <div class="progress-bar-fill" id="progressBarFill" style="width: 100%;"></div>
+        </div>
+      </div>
+
+      <!-- Cart Items List -->
+      <div class="cart-drawer-items" id="cartItemsContainer">
+        <!-- Injected via JS -->
+      </div>
+
+      <!-- Cart Footer / Subtotal / Checkout -->
+      <div class="cart-drawer-footer" id="cartFooter">
+        <div class="packaging-option">
+          <input type="checkbox" id="giftPackagingCheckbox" checked>
+          <label for="giftPackagingCheckbox">
+            <span>Complimentary Signature BAKRI Monogram Gift Box & Satin Ribbon</span>
+          </label>
+        </div>
+
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <span class="summary-value" id="cartSubtotal">$0.00</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Estimated Taxes & Duties</span>
+          <span class="summary-value">Included (DDP)</span>
+        </div>
+        <div class="cart-summary-row grand-total">
+          <span>Total Investment</span>
+          <span class="summary-value" id="cartTotal">$0.00</span>
+        </div>
+
+        <button class="btn btn-primary btn-block" id="proceedCheckoutBtn">
+          PROCEED TO BESPOKE CHECKOUT
+        </button>
+        <button class="btn btn-outline btn-block mt-2" id="continueShoppingBtn">
+          CONTINUE BROWSING
+        </button>
+        
+        <p class="cart-secure-note">
+          <i data-lucide="shield-check"></i> Encrypted 256-Bit Swiss Banking Grade Security
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wishlist Drawer / Modal -->
+  <div class="modal" id="wishlistModal" aria-hidden="true">
+    <div class="modal-overlay" id="wishlistOverlay"></div>
+    <div class="modal-dialog wishlist-dialog">
+      <button class="modal-close-btn" id="closeWishlistBtn" aria-label="Close wishlist">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="wishlist-header">
+        <span class="section-kicker">SAVED FOR LATER</span>
+        <h3 class="wishlist-title">Your Private Wishlist</h3>
+      </div>
+      <div class="wishlist-items-grid" id="wishlistItemsGrid">
+        <!-- Injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Multi-Step Bespoke Checkout Modal -->
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-overlay" id="checkoutOverlay"></div>
+    <div class="modal-dialog checkout-dialog">
+      <button class="modal-close-btn" id="closeCheckoutBtn" aria-label="Close checkout">
+        <i data-lucide="x"></i>
+      </button>
+
+      <!-- VIEW 1: ACTIVE ORDER FORM -->
+      <div id="checkoutFormView">
+        <div class="checkout-header">
+          <span class="section-kicker">MAISON BAKRI PRIVILÈGE</span>
+          <h2 class="auth-title">Bespoke Commission & Order Placement</h2>
+          <p class="auth-desc">Your garments will be handcrafted and hand-pressed by our Milan & Paris master tailors.</p>
+        </div>
+
+        <form id="bespokeOrderForm" novalidate>
+          <div class="checkout-layout-grid">
+            <!-- Left Form Column -->
+            <div class="checkout-form-column">
+              <!-- Client Identity Dossier -->
+              <div class="checkout-client-banner">
+                <div class="checkout-client-left">
+                  <div class="checkout-client-avatar" id="checkoutAvatar">AS</div>
+                  <div class="checkout-client-meta">
+                    <h5 id="checkoutName">Lord Alistair Sterling</h5>
+                    <p id="checkoutTier">Haute Connoisseur • Dossier Verified</p>
+                  </div>
+                </div>
+                <div style="font-size: 0.72rem; color: var(--color-text-dim);" id="checkoutEmail">
+                  alistair@bakri-salon.com
+                </div>
+              </div>
+
+              <!-- Step 1: Destination -->
+              <div class="checkout-section-block">
+                <h4 class="checkout-section-title">
+                  <i data-lucide="map-pin"></i> 1. White-Glove Courier Destination
+                </h4>
+                <div class="form-group" style="margin-bottom: 1rem;">
+                  <label class="form-label" for="shippingAddress">Private Residence or Salon Address</label>
+                  <input type="text" id="shippingAddress" class="form-input" placeholder="14 Place Vendôme, Suite 402" required value="14 Place Vendôme, Suite 402">
+                </div>
+                <div class="form-group-row" style="margin-bottom: 1rem;">
+                  <div class="form-group">
+                    <label class="form-label" for="shippingCity">City</label>
+                    <input type="text" id="shippingCity" class="form-input" placeholder="Paris" required value="Paris">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="shippingCountry">Country / Territory</label>
+                    <input type="text" id="shippingCountry" class="form-input" placeholder="France" required value="France">
+                  </div>
+                </div>
+                <div class="form-group-row">
+                  <div class="form-group">
+                    <label class="form-label" for="shippingPhone">Concierge Contact Phone</label>
+                    <input type="tel" id="shippingPhone" class="form-input" placeholder="+33 1 42 68 55 00" required value="+33 1 42 68 55 00">
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label" for="shippingNotes">Delivery Instructions <span class="form-label-optional">Optional</span></label>
+                    <input type="text" id="shippingNotes" class="form-input" placeholder="Hand-deliver to private concierge desk">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 2: Presentation & Gift Wrapping -->
+              <div class="checkout-section-block">
+                <h4 class="checkout-section-title">
+                  <i data-lucide="gift"></i> 2. Bespoke Packaging & Presentation
+                </h4>
+                <label class="form-checkbox-label" style="margin-bottom: 0.8rem;">
+                  <input type="checkbox" id="checkoutGiftBox" checked>
+                  <span>Complimentary Handcrafted BAKRI Monogram Keepsake Box & Silk-Satin Ribbon</span>
+                </label>
+                <div class="form-group">
+                  <label class="form-label" for="checkoutGiftMessage">
+                    <span>Calligraphed Envelope Message</span>
+                    <span class="form-label-optional">Optional</span>
+                  </label>
+                  <textarea id="checkoutGiftMessage" class="form-textarea" rows="2" placeholder="Include a personalized handwritten card for the recipient..."></textarea>
+                </div>
+              </div>
+
+              <!-- Step 3: Settlement Method -->
+              <div class="checkout-section-block">
+                <h4 class="checkout-section-title">
+                  <i data-lucide="shield-check"></i> 3. Settlement & Payment Authorization
+                </h4>
+                <div class="payment-methods-grid">
+                  <div class="payment-method-card">
+                    <input type="radio" name="paymentOption" id="payCenturion" value="Centurion / Black Card" checked>
+                    <label for="payCenturion">
+                      <i data-lucide="credit-card"></i>
+                      <span>Centurion Black</span>
+                    </label>
+                  </div>
+                  <div class="payment-method-card">
+                    <input type="radio" name="paymentOption" id="payWire" value="Direct Swiss Wire Transfer">
+                    <label for="payWire">
+                      <i data-lucide="landmark"></i>
+                      <span>Swiss Wire</span>
+                    </label>
+                  </div>
+                  <div class="payment-method-card">
+                    <input type="radio" name="paymentOption" id="payApple" value="Apple Pay VIP Biometric">
+                    <label for="payApple">
+                      <i data-lucide="apple"></i>
+                      <span>Apple Pay VIP</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Summary Column -->
+            <div class="checkout-summary-column">
+              <h4 class="checkout-summary-title">Commission Summary</h4>
+              <div class="checkout-items-list" id="checkoutItemsList">
+                <!-- Injected via JS -->
+              </div>
+
+              <div class="cart-summary-row">
+                <span>Subtotal</span>
+                <span class="summary-value" id="checkoutSubtotal">$0.00</span>
+              </div>
+              <div class="cart-summary-row">
+                <span>White-Glove Courier</span>
+                <span class="summary-value" style="color: var(--color-gold);">Complimentary</span>
+              </div>
+              <div class="cart-summary-row">
+                <span>Signature Presentation Box</span>
+                <span class="summary-value" style="color: var(--color-gold);">Included</span>
+              </div>
+              <div class="cart-summary-row">
+                <span>Duties & Import Taxes (DDP)</span>
+                <span class="summary-value">Included</span>
+              </div>
+
+              <div class="cart-summary-row grand-total" style="margin-top: 1rem; padding-top: 1rem;">
+                <span>Total Investment</span>
+                <span class="summary-value" id="checkoutTotal">$0.00</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block mt-2" id="authorizeOrderBtn" style="padding: 1rem 1.5rem; font-size: 0.8rem; letter-spacing: 0.18em;">
+                <i data-lucide="crown"></i> AUTHORIZE BESPOKE COMMISSION
+              </button>
+
+              <p class="cart-secure-note" style="margin-top: 1.2rem;">
+                <i data-lucide="shield-check"></i> Encrypted 256-Bit Swiss Banking Grade Security
+              </p>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <!-- VIEW 2: CONFIRMED ORDER RECEIPT -->
+      <div id="checkoutReceiptView" style="display: none;">
+        <div class="order-receipt-card">
+          <div class="receipt-crest-icon">
+            <i data-lucide="award"></i>
+          </div>
+          <span class="section-kicker">COMMISSION CONFIRMED</span>
+          <h2 class="auth-title">Welcome to the World of BAKRI</h2>
+          <div class="receipt-order-ref" id="orderNumberCode">#MB-2026-8942</div>
+          <p class="auth-desc" style="max-width: 520px; margin: 0 auto 1.5rem;">
+            Your bespoke commission has been transmitted to our Paris dispatch salon. Your dedicated concierge is overseeing hand-pressing, atelier validation, and white-glove packaging.
+          </p>
+
+          <div class="receipt-details-box">
+            <div class="receipt-row">
+              <span>Client Connoisseur</span>
+              <span id="receiptClientName">Lord Alistair Sterling</span>
+            </div>
+            <div class="receipt-row">
+              <span>Destination</span>
+              <span id="receiptDestination">14 Place Vendôme, Paris</span>
+            </div>
+            <div class="receipt-row">
+              <span>Settlement</span>
+              <span id="receiptPaymentMethod">Centurion / Black Card</span>
+            </div>
+            <div class="receipt-row">
+              <span>Dedicated Concierge</span>
+              <span>Mme. Geneviève Laurent (Paris)</span>
+            </div>
+            <div class="receipt-row">
+              <span>Total Investment</span>
+              <span id="receiptTotal" style="color: var(--color-gold-bright); font-size: 1.05rem;">$0.00</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
+            <button class="btn btn-primary" id="finishCheckoutBtn">CONTINUE BROWSING</button>
+            <button class="btn btn-outline" id="viewOrdersInSalonBtn">VIEW IN CLIENT SALON</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Private Client Salon Modal -->
+  <div class="modal" id="accountModal" aria-hidden="true">
+    <div class="modal-overlay" id="accountOverlay"></div>
+    <div class="modal-dialog account-dialog">
+      <button class="modal-close-btn" id="closeAccountBtn" aria-label="Close salon modal">
+        <i data-lucide="x"></i>
+      </button>
+
+      <!-- Fullscreen Link Header -->
+      <div style="display: flex; justify-content: flex-end; margin-bottom: 0.8rem; padding-right: 2rem;">
+        <a href="login.html" class="auth-back-link" style="font-size: 0.7rem; color: var(--color-gold);">
+          <span>Dedicated Salon Experience</span>
+          <i data-lucide="external-link" style="width: 13px; height: 13px;"></i>
+        </a>
+      </div>
+
+      <!-- LOGGED-IN VIEW: CLIENT SALON DASHBOARD -->
+      <div id="modalClientDashboard" class="client-dashboard-panel">
+        <div class="auth-header-block">
+          <span class="auth-kicker">MAISON BAKRI PRIVILÈGE</span>
+          <h2 class="auth-title">Client Salon</h2>
+          <p class="auth-desc">Welcome back to your private bespoke sanctuary.</p>
+        </div>
+
+        <div class="dashboard-hero-card">
+          <div class="client-profile-header">
+            <div class="client-crest-avatar" id="modalDashAvatar">AS</div>
+            <div class="client-info-meta">
+              <span class="client-vip-tier-tag">
+                <i data-lucide="crown"></i>
+                <span id="modalDashTier">Haute Connoisseur</span>
+              </span>
+              <h3 class="client-greeting-name" id="modalDashGreeting">Lord Alistair Sterling</h3>
+              <p class="client-id-text" id="modalDashId">Dossier: #MB-VIP-8821 • Member since 2024</p>
+            </div>
+          </div>
+
+          <div class="dashboard-stats-grid">
+            <div class="stat-item">
+              <span class="stat-value" id="modalDashOrders">3</span>
+              <span class="stat-label">Commissions</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Paris</span>
+              <span class="stat-label">Main Salon</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-value">Active</span>
+              <span class="stat-label">Bespoke Fit</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Client Bio, Gender & Style Philosophy Card -->
+        <div class="client-bio-card" id="modalDashBioCard">
+          <div class="bio-header">
+            <div class="bio-title-wrap">
+              <span class="bio-title"><i data-lucide="feather"></i> Style Bio & Dossier</span>
+              <span class="client-gender-pill" id="modalDashGender"><i data-lucide="user"></i> Male</span>
+            </div>
+            <button type="button" class="btn-edit-profile-trigger" id="modalOpenEditProfileBtn">
+              <i data-lucide="edit-3"></i> <span>Edit Profile</span>
+            </button>
+          </div>
+          <p class="client-bio-text" id="modalDashBio">"Patron of haute couture and connoisseur of Italian silk tailoring and Savile Row heritage."</p>
+        </div>
+
+        <!-- Edit Profile Panel -->
+        <div class="profile-edit-panel" id="modalProfileEditPanel">
+          <div class="profile-edit-header">
+            <h4><i data-lucide="sparkles"></i> Refine Bespoke Dossier</h4>
+          </div>
+          <form id="modalProfileEditForm" class="auth-form" novalidate>
+            <div class="form-group-row">
+              <div class="form-group">
+                <label class="form-label" for="modalEditSalutation">Salutation</label>
+                <select id="modalEditSalutation" class="form-select">
+                  <option value="Monsieur">Monsieur</option>
+                  <option value="Madame">Madame</option>
+                  <option value="Mademoiselle">Mademoiselle</option>
+                  <option value="Lady">Lady</option>
+                  <option value="Lord">Lord</option>
+                  <option value="Dr.">Dr.</option>
+                  <option value="Mx.">Mx.</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="modalEditFullName">Legal Name / User Name</label>
+                <input type="text" id="modalEditFullName" class="form-input" required autocomplete="name">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="modalEditGender">Gender / Tailoring Fit</label>
+              <select id="modalEditGender" class="form-select">
+                <option value="Male">Male / Pour Homme</option>
+                <option value="Female">Female / Pour Femme</option>
+                <option value="Non-Binary">Non-Binary / Unisexe</option>
+                <option value="Prefer not to specify">Prefer not to specify</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="modalEditBio">
+                <span>About Me & Style Philosophy</span>
+                <span class="form-label-optional">Bespoke Notes</span>
+              </label>
+              <textarea id="modalEditBio" class="form-textarea" rows="3" placeholder="Describe your personal style, tailoring notes, or wardrobe philosophy..."></textarea>
+            </div>
+
+            <div class="profile-edit-actions">
+              <button type="submit" class="btn-auth-submit" id="modalSaveProfileBtn">
+                <i data-lucide="check" style="width: 15px; height: 15px;"></i>
+                <span>Save Bespoke Dossier</span>
+              </button>
+              <button type="button" class="btn-cancel-edit" id="modalCancelEditProfileBtn">Cancel</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="concierge-privilege-card">
+          <div class="concierge-card-left">
+            <div class="concierge-avatar-icon">
+              <i data-lucide="gem"></i>
+            </div>
+            <div class="concierge-details">
+              <h4 id="modalDashConcierge">Mme. Geneviève Laurent</h4>
+              <p>Personal Atelier Concierge • Paris</p>
+            </div>
+          </div>
+          <button class="btn-contact-concierge" id="modalConciergeContactBtn">
+            Inquire
+          </button>
+        </div>
+
+        <!-- Archival Commissions & Orders -->
+        <div class="client-orders-section" id="modalOrdersSection">
+          <div class="client-orders-header">
+            <h4><i data-lucide="package"></i> Archival Commissions & Orders</h4>
+            <span style="font-size: 0.7rem; color: var(--color-gold);" id="modalOrdersCountLabel">2 Commissions</span>
+          </div>
+          <div class="client-orders-list" id="modalOrdersList">
+            <!-- Injected via JS -->
+          </div>
+        </div>
+
+        <div class="dashboard-actions-grid">
+          <a href="#collections" class="btn-dashboard-action" id="modalGoCollectionsBtn">
+            <i data-lucide="sparkles"></i>
+            <span>Browse Catalog</span>
+          </a>
+          <a href="#atelier" class="btn-dashboard-action" id="modalGoAtelierBtn">
+            <i data-lucide="calendar"></i>
+            <span>Private Fitting</span>
+          </a>
+        </div>
+
+        <button class="btn-client-logout" id="modalLogoutBtn">
+          <i data-lucide="log-out"></i>
+          <span>Sign Out of Maison</span>
+        </button>
+      </div>
+
+      <!-- GUEST VIEW: SIGN IN / SIGN UP -->
+      <div id="modalGuestAuth">
+        <!-- Mandatory Login Checkout Gate Alert -->
+        <div class="auth-gate-banner" id="authGateBanner" style="display: none;">
+          <div class="auth-gate-icon">
+            <i data-lucide="crown"></i>
+          </div>
+          <div class="auth-gate-content">
+            <h4>Maison Privilège Required to Order</h4>
+            <p>To commission these bespoke pieces and finalize your order, please sign in or register below. Your shopping bag is securely reserved.</p>
+          </div>
+        </div>
+
+        <div class="auth-header-block">
+          <span class="auth-kicker">MAISON BAKRI PRIVILÈGE</span>
+          <h2 class="auth-title" id="modalAuthTitle">Enter the Maison</h2>
+          <p class="auth-desc" id="modalAuthSubtitle">Access your private salon, custom measurements, and bespoke allocations.</p>
+        </div>
+
+        <!-- Demo Connoisseur Button -->
+        <div class="auth-demo-banner" id="modalDemoBanner">
+          <div class="auth-demo-text">
+            <strong>Lord Alistair Sterling</strong>
+            <span>One-click test VIP Connoisseur access</span>
+          </div>
+          <button type="button" class="btn-demo-auth" id="modalQuickDemoBtn">
+            ✦ Quick VIP Demo
+          </button>
+        </div>
+
+        <!-- Tabs Nav -->
+        <div class="auth-tabs-nav">
+          <button type="button" class="auth-tab-btn active" id="modalTabSignInBtn">Sign In</button>
+          <button type="button" class="auth-tab-btn" id="modalTabSignUpBtn">Create Account</button>
+        </div>
+
+        <!-- TAB 1: SIGN IN -->
+        <div id="modalSignInPanel" class="auth-form-panel active">
+          <form id="modalSignInForm" class="auth-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="modalLoginEmail">Email Address or Client ID</label>
+              <input type="email" id="modalLoginEmail" class="form-input" placeholder="connoisseur@maisonbakri.com" required autocomplete="username">
+            </div>
+
+            <div class="form-group">
+              <div class="form-label">
+                <span>Secret Key / Password</span>
+              </div>
+              <div class="password-field-wrapper">
+                <input type="password" id="modalLoginPassword" class="form-input" placeholder="••••••••••••" required autocomplete="current-password">
+                <button type="button" class="password-toggle-btn" id="modalLoginPasswordToggle" aria-label="Toggle password visibility">
+                  <i data-lucide="eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <div class="auth-form-helpers">
+              <label class="form-checkbox-label">
+                <input type="checkbox" id="modalRememberMe" checked>
+                <span>Remember me</span>
+              </label>
+              <a href="#" class="forgot-password-link" id="modalShowForgotBtn">Forgot password?</a>
+            </div>
+
+            <button type="submit" class="btn-auth-submit" id="modalSignInSubmitBtn">
+              <span>ENTER THE MAISON</span>
+              <i data-lucide="arrow-right" style="width: 16px; height: 16px;"></i>
+            </button>
+          </form>
+
+          <div class="auth-divider">
+            <span class="auth-divider-line"></span>
+            <span class="auth-divider-text">OR AUTHENTICATE WITH</span>
+            <span class="auth-divider-line"></span>
+          </div>
+
+          <div class="auth-social-row">
+            <button type="button" class="btn-social-auth" id="modalAppleAuthBtn">
+              <i data-lucide="apple"></i>
+              <span>Apple ID</span>
+            </button>
+            <button type="button" class="btn-social-auth" id="modalPasskeyAuthBtn">
+              <i data-lucide="key"></i>
+              <span>Passkey</span>
+            </button>
+          </div>
+
+          <div class="auth-switch-prompt">
+            <span>Seeking bespoke membership?</span>
+            <a href="#" id="modalLinkToSignUp">Request Maison Membership</a>
+          </div>
+        </div>
+
+        <!-- TAB 2: SIGN UP -->
+        <div id="modalSignUpPanel" class="auth-form-panel">
+          <form id="modalSignUpForm" class="auth-form" novalidate>
+            <div class="form-group-row">
+              <div class="form-group">
+                <label class="form-label" for="modalRegSalutation">Salutation</label>
+                <select id="modalRegSalutation" class="form-select">
+                  <option value="Monsieur">Monsieur</option>
+                  <option value="Madame">Madame</option>
+                  <option value="Mademoiselle">Mademoiselle</option>
+                  <option value="Lady">Lady</option>
+                  <option value="Lord">Lord</option>
+                  <option value="Dr.">Dr.</option>
+                  <option value="Mx.">Mx.</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="modalRegFullName">Full Legal Name / User Name</label>
+                <input type="text" id="modalRegFullName" class="form-input" placeholder="Alexandre de Saint-Germain" required autocomplete="name">
+              </div>
+            </div>
+
+            <div class="form-group-row">
+              <div class="form-group">
+                <label class="form-label" for="modalRegGender">Gender / Tailoring Fit</label>
+                <select id="modalRegGender" class="form-select">
+                  <option value="Male">Male / Pour Homme</option>
+                  <option value="Female">Female / Pour Femme</option>
+                  <option value="Non-Binary">Non-Binary / Unisexe</option>
+                  <option value="Prefer not to specify">Prefer not to specify</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="modalRegEmail">Private Email Address</label>
+                <input type="email" id="modalRegEmail" class="form-input" placeholder="alexandre@couture.com" required autocomplete="email">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="modalRegBio">
+                <span>About Me & Style Philosophy</span>
+                <span class="form-label-optional">Optional</span>
+              </label>
+              <textarea id="modalRegBio" class="form-textarea" rows="2" placeholder="Tell us about your sartorial tastes or tailoring preferences..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <div class="form-label">
+                <span>Secret Key / Password</span>
+              </div>
+              <div class="password-field-wrapper">
+                <input type="password" id="modalRegPassword" class="form-input" placeholder="At least 6 characters" required autocomplete="new-password">
+                <button type="button" class="password-toggle-btn" id="modalRegPasswordToggle" aria-label="Toggle password visibility">
+                  <i data-lucide="eye"></i>
+                </button>
+              </div>
+              <div class="password-meter-container">
+                <div class="password-meter-track">
+                  <div class="password-meter-fill" id="modalPwdMeterFill"></div>
+                </div>
+                <div class="password-meter-label" id="modalPwdMeterLabel">
+                  Security: <span class="weak-text">Required</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Couture Interests -->
+            <div class="form-group">
+              <label class="form-label">
+                <span>Couture Preferences</span>
+                <span class="form-label-optional">Optional</span>
+              </label>
+              <div class="preference-grid">
+                <div class="preference-pill">
+                  <input type="checkbox" id="modalPrefCouture" value="Haute Couture" checked>
+                  <label for="modalPrefCouture">Haute Couture</label>
+                </div>
+                <div class="preference-pill">
+                  <input type="checkbox" id="modalPrefMenswear" value="Tailored Menswear" checked>
+                  <label for="modalPrefMenswear">Tailored Menswear</label>
+                </div>
+                <div class="preference-pill">
+                  <input type="checkbox" id="modalPrefSilk" value="Silk & Cashmere">
+                  <label for="modalPrefSilk">Silk & Cashmere</label>
+                </div>
+                <div class="preference-pill">
+                  <input type="checkbox" id="modalPrefLeather" value="Artisanal Leather">
+                  <label for="modalPrefLeather">Artisanal Leather</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group" style="gap: 0.8rem; margin-top: 0.3rem;">
+              <label class="form-checkbox-label">
+                <input type="checkbox" id="modalRegNewsletter" checked>
+                <span>Receive private invitations to confidential runway previews.</span>
+              </label>
+              <label class="form-checkbox-label">
+                <input type="checkbox" id="modalRegTerms" required checked>
+                <span>I agree to the Maison BAKRI Connoisseur Charter.</span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn-auth-submit" id="modalSignUpSubmitBtn">
+              <span>REQUEST MAISON ACCESS</span>
+              <i data-lucide="crown" style="width: 16px; height: 16px;"></i>
+            </button>
+          </form>
+
+          <div class="auth-switch-prompt">
+            <span>Already a registered connoisseur?</span>
+            <a href="#" id="modalLinkToSignIn">Sign In to Salon</a>
+          </div>
+        </div>
+
+        <!-- TAB 3: FORGOT PASSWORD -->
+        <div id="modalForgotPanel" class="auth-form-panel">
+          <div class="auth-header-block" style="margin-bottom: 1.2rem;">
+            <h3 style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--color-pearl); margin-bottom: 0.4rem;">Key Recovery</h3>
+            <p class="auth-desc">Enter your registered connoisseur email to dispatch access restoration instructions.</p>
+          </div>
+
+          <form id="modalForgotForm" class="auth-form" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="modalForgotEmail">Registered Email Address</label>
+              <input type="email" id="modalForgotEmail" class="form-input" placeholder="connoisseur@maisonbakri.com" required>
+            </div>
+
+            <button type="submit" class="btn-auth-submit">
+              <span>DISPATCH RECOVERY LINK</span>
+              <i data-lucide="send" style="width: 16px; height: 16px;"></i>
+            </button>
+          </form>
+
+          <div class="auth-switch-prompt">
+            <a href="#" id="modalBackToSignInFromForgot">← Return to Sign In</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Floating Toast Notifications -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Main JS -->
+  <!-- Shared Auth Engine & Main Engine -->
+  <script src="auth.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
